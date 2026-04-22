@@ -1,0 +1,4 @@
+v4l2_camera_node:
+  ros__parameters:
+    image_size: [1280, 720]
+    video_device: /dev/video0
