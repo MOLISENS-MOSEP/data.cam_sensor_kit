@@ -1,4 +1,6 @@
-v4l2_camera_node:
+camera_node:
   ros__parameters:
-    image_size: [1280, 720]
-    video_device: /dev/video0
+    camera: /base/soc/i2c0mux/i2c@1/imx477@1a
+    width: 1920
+    height: 1080
+    format: RGB888

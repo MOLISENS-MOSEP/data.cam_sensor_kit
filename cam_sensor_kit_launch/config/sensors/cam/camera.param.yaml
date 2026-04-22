@@ -1,0 +1,5 @@
+camera_node:
+  ros__parameters:
+    width: 1920
+    height: 1080
+    format: RGB888
