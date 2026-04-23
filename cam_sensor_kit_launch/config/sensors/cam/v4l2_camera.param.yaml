@@ -1,6 +1,5 @@
-camera_node:
+/sensing/cam/v4l2_camera:
   ros__parameters:
-    camera: /base/soc/i2c0mux/i2c@1/imx477@1a
-    width: 1920
-    height: 1080
-    format: RGB888
+    video_device: "/dev/video0"
+    pixel_format: "YUYV"
+    image_size: [1920, 1080]

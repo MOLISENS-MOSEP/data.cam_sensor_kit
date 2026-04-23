@@ -13,7 +13,7 @@ from launch_ros.substitutions import FindPackageShare
 def generate_launch_description():
     cam_pkg_dir = Path(get_package_share_directory("cam_sensor_kit_launch"))
 
-    default_params_file = cam_pkg_dir / "config" / "sensors" / "cam" / "camera.param.yaml"
+    default_params_file = cam_pkg_dir / "config" / "sensors" / "cam" / "v4l2_camera.param.yaml"
     foxglove_launch_file = PathJoinSubstitution(
         [FindPackageShare("foxglove_bridge"), "launch", "foxglove_bridge_launch.xml"]
     )
@@ -39,10 +39,10 @@ def generate_launch_description():
     )
 
     camera_node_action = Node(
-        package="camera_ros",
-        executable="camera_node",
+        package="v4l2_camera",
+        executable="v4l2_camera_node",
         namespace=camera_namespace,
-        name="camera_node",
+        name="v4l2_camera",
         output="screen",
         parameters=[params_file],
     )
